@@ -1,25 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
 :root {
-  --bg-primary: #FBF9F5;
-  --bg-secondary: #F3EFE6;
+  --bg-primary: #FAF7F2;
+  --bg-secondary: #F2ECE1;
   --bg-card: #FFFFFF;
   --bg-card-hover: #FCFAF6;
-  --border-color: #E6E0D4;
-  --border-color-hover: #A89F91;
+  --border-color: #E5DDD0;
+  --border-color-hover: #9E9382;
   --text-primary: #1C1917;
   --text-secondary: #57534E;
   --text-muted: #8C8479;
   --accent: #8C6D46;
-  --accent-light: #F4EDE2;
-  --accent-badge: #ECE4D6;
+  --accent-light: #F3ECE1;
+  --accent-badge: #EBE2D3;
   --status-green: #2B6E4E;
-  --status-green-bg: #EAF4EE;
+  --status-green-bg: #E7F3EC;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
-  --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.04);
-  --shadow-md: 0 4px 12px rgba(28, 25, 23, 0.06);
-  --shadow-lg: 0 12px 32px rgba(28, 25, 23, 0.08);
+  --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.04);
+  --shadow-md: 0 4px 16px rgba(28, 25, 23, 0.06);
+  --shadow-lg: 0 16px 36px rgba(28, 25, 23, 0.08);
 }
 
 [data-theme="dark"] {
@@ -93,13 +93,13 @@ body {
   z-index: 50;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  background-color: rgba(251, 249, 245, 0.88);
+  background-color: rgba(250, 247, 242, 0.9);
   border-bottom: 1px solid var(--border-color);
   transition: background-color 0.3s ease;
 }
 
 [data-theme="dark"] .navbar {
-  background-color: rgba(20, 19, 18, 0.88);
+  background-color: rgba(20, 19, 18, 0.9);
 }
 
 .nav-content {
@@ -215,6 +215,40 @@ body {
   padding: 4.5rem 0 3.5rem;
 }
 
+.hero-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-photo-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.hero-photo {
+  width: 155px;
+  height: 155px;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+  background-color: var(--bg-secondary);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.hero-photo:hover {
+  transform: scale(1.03);
+  border-color: var(--accent);
+}
+
 .hero-tag {
   display: inline-flex;
   align-items: center;
@@ -225,12 +259,12 @@ body {
   background: var(--accent-light);
   padding: 0.3rem 0.75rem;
   border-radius: 9999px;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.25rem;
   border: 1px solid var(--border-color);
 }
 
 .hero-title {
-  font-size: 2.75rem;
+  font-size: 2.65rem;
   font-weight: 800;
   line-height: 1.18;
   margin-bottom: 1rem;
@@ -239,9 +273,9 @@ body {
 }
 
 .hero-subtitle {
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   color: var(--text-secondary);
-  max-width: 680px;
+  max-width: 640px;
   margin-bottom: 2rem;
   line-height: 1.65;
 }
@@ -251,13 +285,13 @@ body {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.85rem;
-  margin-bottom: 3.5rem;
 }
 
 .metrics-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 1rem;
+  margin-top: 2rem;
 }
 
 .metric-card {
@@ -713,7 +747,16 @@ body {
   opacity: 1;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 820px) {
+  .hero-layout {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1.75rem;
+  }
+  .hero-photo {
+    width: 120px;
+    height: 120px;
+  }
   .hero-title {
     font-size: 2.1rem;
   }

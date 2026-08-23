@@ -1,9 +1,12 @@
 // Portfolio Interactive Logic
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Theme Toggle
+  // Theme Toggle (Default to Light / Warm Beige)
   const themeToggleBtn = document.getElementById('theme-toggle');
-  const currentTheme = localStorage.getItem('theme') || 'dark';
+  const savedTheme = localStorage.getItem('theme');
+  
+  // Set default theme to light (Blanc et Beige) if not explicitly set
+  const currentTheme = savedTheme ? savedTheme : 'light';
   document.documentElement.setAttribute('data-theme', currentTheme);
 
   if (themeToggleBtn) {
@@ -12,9 +15,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const newTheme = activeTheme === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', newTheme);
       localStorage.setItem('theme', newTheme);
-      themeToggleBtn.innerText = newTheme === 'dark' ? '🌙' : '☀️';
+      themeToggleBtn.innerText = newTheme === 'dark' ? 'Light Theme' : 'Dark Theme';
     });
-    themeToggleBtn.innerText = currentTheme === 'dark' ? '🌙' : '☀️';
+    themeToggleBtn.innerText = currentTheme === 'dark' ? 'Light Theme' : 'Dark Theme';
   }
 
   // Project Filtering
