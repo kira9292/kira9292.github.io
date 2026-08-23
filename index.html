@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdoulkarim Ly — Software & AI Systems Engineer</title>
+  <meta name="description" content="Portfolio of Abdoulkarim Ly — Software & AI Engineer specialized in Distributed Systems, Cloud Architectures, and MLOps / RAG." />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="nav-brand">
+        <span style="color: var(--accent-blue);">AL</span>
+        <span>Abdoulkarim Ly</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#awards" class="nav-link">Honors</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <span class="badge-status">
+          <span class="status-dot"></span> Available for Roles
+        </span>
+        <button id="theme-toggle" class="btn btn-secondary" style="padding: 0.4rem 0.65rem; font-size: 0.85rem;" title="Toggle Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+      <div class="container">
+        <div class="hero-tag">
+          <span>🎓 M.Sc. Computer Science & Telecom</span>
+          <span>•</span>
+          <span>École Polytechnique de Thiès</span>
+        </div>
+
+        <h1 class="hero-title">
+          Software & AI Systems Engineer
+        </h1>
+
+        <p class="hero-subtitle">
+          Specialized in architecting high-throughput distributed backends, resilient cloud infrastructures, and production MLOps & RAG pipelines.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore Engineered Systems ▹
+          </a>
+          <a href="https://linkedin.com/in/abdoulkarim-ly-9a083b282" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            LinkedIn Profile
+          </a>
+          <a href="https://github.com/kira9292" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            GitHub (@kira9292)
+          </a>
+          <button onclick="copyEmail()" class="btn btn-secondary">
+            Copy Email
+          </button>
+        </div>
+
+        <!-- Key Metrics Grid -->
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-value" style="color: #facc15;">3x 🥇</div>
+            <div class="metric-label">1st Prize Hackathon Winner</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" style="color: var(--accent-emerald);">&lt; 1.2s</div>
+            <div class="metric-label">Real-Time Leak Detection (Petrosen)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" style="color: var(--accent-blue);">R² = 0.891</div>
+            <div class="metric-label">MLOps Pricing Benchmark (54 Runs)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" style="color: var(--accent-purple);">Enterprise</div>
+            <div class="metric-label">OpenShift & Meta APIs in Production</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards & Honors -->
+    <section id="awards" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Recognition</div>
+          <h2 class="section-title">Major Honors & Awards</h2>
+        </div>
+
+        <div class="awards-grid">
+          <div class="award-card">
+            <div>
+              <span class="award-badge">🥇 1st Prize Winner</span>
+              <h3 class="award-title">PAS Challenge 2024 (Team BrainX)</h3>
+              <p class="award-desc">
+                Real-time IoT telemetry stream processing & ML for Petrosen hydrocarbon transport pipelines.
+              </p>
+            </div>
+            <div class="award-impact">
+              Impact: Cut critical leak detection from 1 month to sub-second real-time alert (< 1.2s).
+            </div>
+          </div>
+
+          <div class="award-card">
+            <div>
+              <span class="award-badge">🥇 1st Prize Winner</span>
+              <h3 class="award-title">Official YOG Dakar 2026 Hackathon</h3>
+              <p class="award-desc">
+                Architected <strong>DakarFlow</strong>, an event-scale digital spectator solution uniting real-time multi-venue routing and low-latency virtual AI concierge.
+              </p>
+            </div>
+            <div class="award-impact">
+              Scale: High-concurrency event routing on Contabo VPS cluster.
+            </div>
+          </div>
+
+          <div class="award-card">
+            <div>
+              <span class="award-badge">🥇 1st Prize Winner</span>
+              <h3 class="award-title">Senelec 72h Hackathon (AI Agent)</h3>
+              <p class="award-desc">
+                Engineered an omnichannel conversational AI agent on Meta Developer APIs (WhatsApp & Messenger) with automated triage.
+              </p>
+            </div>
+            <div class="award-impact">
+              Deployment: Automated business workflows & Azure DevOps CI/CD.
+            </div>
+          </div>
+
+          <div class="award-card">
+            <div>
+              <span class="award-badge" style="background: rgba(139, 92, 246, 0.1); color: #a78bfa;">🏆 Trophy Winner</span>
+              <h3 class="award-title">Africa T-Award 2025 & PAS Challenge 2025</h3>
+              <p class="award-desc">
+                Honored with the Continental Africa T-Award 2025 Trophy and 3rd Prize at the PAS Challenge 2025 for engineering innovation.
+              </p>
+            </div>
+            <div class="award-impact">
+              Recognition: Continental tech trophy for innovative systems engineering.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Career</div>
+          <h2 class="section-title">Engineering Tenure & Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">AI Software & Digitalization Engineer</h3>
+                <div class="timeline-company">Senelec (Contractor)</div>
+              </div>
+              <div class="timeline-date font-mono">Nov 2025 – Jul 2026</div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Architected and deployed an omnichannel AI conversational agent integrated via Meta for Developers (WhatsApp Cloud API & Messenger API) for automated triage and customer support.</li>
+              <li>Automated internal business workflows and implemented robust CI/CD pipelines under Azure DevOps following Agile/Scrum best practices.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Full-Stack & AI Engineer</h3>
+                <div class="timeline-company">Sonatel (Orange Senegal) — Graduation Internship</div>
+              </div>
+              <div class="timeline-date font-mono">Feb 2026 – Aug 2026</div>
+            </div>
+            <ul class="timeline-bullets">
+              <li><strong>Intelligent Mail Routing:</strong> Designed and deployed an AI microservice (FastAPI, CamemBERT, LangChain, RAG) automating enterprise document classification on OpenShift via GitLab & Jenkins.</li>
+              <li><strong>SelfcareRH:</strong> Developed an internal HR web platform for permanent employees based on a scalable Micro-frontend architecture.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Systems & Middleware Developer</h3>
+                <div class="timeline-company">COJOJ (YOG Dakar 2026) — Consultancy</div>
+              </div>
+              <div class="timeline-date font-mono">2026</div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Engineered an event-scale filtering and integration middleware for automated provisioning of user access accounts across Active Directory & Windows Server.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Full-Stack Developer</h3>
+                <div class="timeline-company">Sonatel (Orange Senegal)</div>
+              </div>
+              <div class="timeline-date font-mono">Aug 2024 – Nov 2025</div>
+            </div>
+            <ul class="timeline-bullets">
+              <li><strong>MaxSecu:</strong> Built a physical security supervision and site management web platform for Sonatel's strategic infrastructure.</li>
+              <li><strong>GStage:</strong> Developed the intern management portal using Java Spring Boot & Angular, and spearheaded progressive frontend migration to React with electronic signatures.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Code & Systems</div>
+          <h2 class="section-title">Featured Engineering Projects</h2>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All Systems</button>
+          <button class="filter-tab" data-filter="ai">AI & MLOps</button>
+          <button class="filter-tab" data-filter="systems">Distributed & Backend</button>
+          <button class="filter-tab" data-filter="web3">Security & Web3</button>
+          <button class="filter-tab" data-filter="mobile">Mobile</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Laplace Immo (house-price) -->
+          <div class="project-card" data-category="ai">
+            <div class="project-top">
+              <div class="project-category">MLOps & Machine Learning</div>
+              <h3 class="project-title">Laplace Immo (house-price)</h3>
+              <p class="project-desc">
+                Production-grade real estate pricing engine evaluated on 1,460 observations across 81 features (Ames Housing benchmark).
+              </p>
+              <div class="project-metrics">
+                <strong>Metrics:</strong> R² = 0.891 • RMSE = $26,338 • 54 runs benchmarked across 20+ models • Optuna 60 trials
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">LightGBM</span>
+                <span class="tech-tag">DVC</span>
+                <span class="tech-tag">MLflow</span>
+                <span class="tech-tag">Pytest</span>
+                <span class="tech-tag">uv</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/kira9292/house-price" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub Repository ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Petrosen Leak Detection -->
+          <div class="project-card" data-category="systems">
+            <div class="project-top">
+              <div class="project-category">IoT & Stream Processing</div>
+              <h3 class="project-title">Petrosen Gas Pipeline Leak Detection</h3>
+              <p class="project-desc">
+                Real-time streaming pipeline ingesting high-frequency pressure and volumetric sensors along continental hydrocarbon pipelines.
+              </p>
+              <div class="project-metrics">
+                <strong>Impact:</strong> Reduced leak detection latency from 1 month to &lt; 1.2s • 94.3% reduction in false alarms • 🥇 1st Prize PAS Challenge
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Apache Kafka</span>
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">IoT Sensors</span>
+                <span class="tech-tag">Stream Processing</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/kira9292" target="_blank" rel="noopener noreferrer" class="project-link">
+                View Project Details ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- RepuPass -->
+          <div class="project-card" data-category="web3">
+            <div class="project-top">
+              <div class="project-category">Security & Web3</div>
+              <h3 class="project-title">RepuPass — Decentralized Trust Gate</h3>
+              <p class="project-desc">
+                Passwordless zero-trust authentication gateway verifying Ethereum/EVM wallet ECDSA signatures and on-chain reputation proofs.
+              </p>
+              <div class="project-metrics">
+                <strong>Architecture:</strong> Zero centralized secrets/passwords • EIP-712 non-custodial cryptographic signing
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">MetaMask</span>
+                <span class="tech-tag">EVM</span>
+                <span class="tech-tag">Tailwind</span>
+                <span class="tech-tag">Vite</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://repupass-trust-gate.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link" style="color: var(--accent-emerald);">
+                Live Production Demo ↗
+              </a>
+              <a href="https://github.com/kira9292/repupass-trust-gate" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- DakarFlow -->
+          <div class="project-card" data-category="systems">
+            <div class="project-top">
+              <div class="project-category">Distributed Systems & AI</div>
+              <h3 class="project-title">DakarFlow (YOG Dakar 2026)</h3>
+              <p class="project-desc">
+                Event-scale platform uniting real-time multi-venue navigation, interactive AI virtual assistant, and live push notifications.
+              </p>
+              <div class="project-metrics">
+                <strong>Scale:</strong> Sub-50ms WebSocket updates • Multi-language NLP concierge • 🥇 1st Prize YOG Hackathon
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">WebSockets</span>
+                <span class="tech-tag">Redis Pub/Sub</span>
+                <span class="tech-tag">Contabo VPS</span>
+                <span class="tech-tag">LLM</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/kira9292" target="_blank" rel="noopener noreferrer" class="project-link">
+                View Project Details ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- NFC Ecosystem -->
+          <div class="project-card" data-category="systems">
+            <div class="project-top">
+              <div class="project-category">IoT & Microservices</div>
+              <h3 class="project-title">NFC Secure Transaction Ecosystem</h3>
+              <p class="project-desc">
+                High-concurrency Java Spring Boot microservice paired with a cross-platform Flutter reader for ISO/IEC 14443 badge authentication.
+              </p>
+              <div class="project-metrics">
+                <strong>Reliability:</strong> Containerized Docker runtime • End-to-end integration test coverage
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">Java 21</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Flutter (Dart)</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">REST</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/kira9292/backend-nfc" target="_blank" rel="noopener noreferrer" class="project-link">
+                Backend Repo ↗
+              </a>
+              <a href="https://github.com/kira9292/frontend_nfc" target="_blank" rel="noopener noreferrer" class="project-link">
+                Flutter Client ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- MediFinder -->
+          <div class="project-card" data-category="mobile">
+            <div class="project-top">
+              <div class="project-category">Mobile & Geolocation</div>
+              <h3 class="project-title">MediFinder (pharmacie)</h3>
+              <p class="project-desc">
+                Cross-platform mobile application enabling real-time pharmacy proximity search, medication stock verification, and navigation.
+              </p>
+              <div class="project-metrics">
+                <strong>Features:</strong> Spatial indexing • Live stock checking • Camera prescription upload
+              </div>
+              <div class="project-tech">
+                <span class="tech-tag">React Native</span>
+                <span class="tech-tag">Expo 53</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Expo Router</span>
+                <span class="tech-tag">Geolocation</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/kira9292/pharmacie" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub Repository ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Competencies</div>
+          <h2 class="section-title">Technical Taxonomy</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3 class="skill-cat-title">🧠 AI, RAG & MLOps</h3>
+            <div class="skill-tags">
+              <span class="skill-pill">PyTorch</span>
+              <span class="skill-pill">LightGBM</span>
+              <span class="skill-pill">RAG</span>
+              <span class="skill-pill">LangChain</span>
+              <span class="skill-pill">Langfuse</span>
+              <span class="skill-pill">CamemBERT</span>
+              <span class="skill-pill">DVC</span>
+              <span class="skill-pill">MLflow</span>
+              <span class="skill-pill">Optuna</span>
+              <span class="skill-pill">YOLO</span>
+              <span class="skill-pill">Meta APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">⚙️ Backend & Distributed Data</h3>
+            <div class="skill-tags">
+              <span class="skill-pill">Java (Spring Boot, Quarkus)</span>
+              <span class="skill-pill">Python (FastAPI, Django)</span>
+              <span class="skill-pill">Apache Kafka</span>
+              <span class="skill-pill">Apache Spark</span>
+              <span class="skill-pill">Redis</span>
+              <span class="skill-pill">PostgreSQL & pgvector</span>
+              <span class="skill-pill">Active Directory</span>
+              <span class="skill-pill">C / C++</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">☁️ Cloud, DevOps & Platform</h3>
+            <div class="skill-tags">
+              <span class="skill-pill">Docker</span>
+              <span class="skill-pill">Kubernetes</span>
+              <span class="skill-pill">OpenShift</span>
+              <span class="skill-pill">Terraform</span>
+              <span class="skill-pill">Ansible</span>
+              <span class="skill-pill">Azure DevOps</span>
+              <span class="skill-pill">GitLab CI / Jenkins</span>
+              <span class="skill-pill">AWS / OCI</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">💻 Web, Mobile & Security</h3>
+            <div class="skill-tags">
+              <span class="skill-pill">TypeScript</span>
+              <span class="skill-pill">React / Next.js</span>
+              <span class="skill-pill">Angular 18</span>
+              <span class="skill-pill">React Native (Expo)</span>
+              <span class="skill-pill">Flutter (Dart)</span>
+              <span class="skill-pill">Web3 & MetaMask</span>
+              <span class="skill-pill">Deep Reinforcement Learning</span>
+              <span class="skill-pill">IoT / NFC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Credentials</div>
+          <h2 class="section-title">Official Certifications</h2>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div>
+              <div class="cert-issuer">Google Cloud</div>
+              <h3 class="cert-name">Generative AI & MLOps Badges</h3>
+            </div>
+            <span class="badge-status" style="width: fit-content;">Verified ↗</span>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <div class="cert-issuer">Microsoft Azure</div>
+              <h3 class="cert-name">Azure AI Agents Certificate</h3>
+            </div>
+            <span class="badge-status" style="width: fit-content;">Verified ↗</span>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <div class="cert-issuer">Oracle Cloud (OCI)</div>
+              <h3 class="cert-name">OCI Cloud Foundations</h3>
+            </div>
+            <span class="badge-status" style="width: fit-content;">Verified ↗</span>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <div class="cert-issuer">Amazon Web Services</div>
+              <h3 class="cert-name">AWS Cloud Foundations</h3>
+            </div>
+            <span class="badge-status" style="width: fit-content;">Verified ↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Box -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <h2 class="contact-title">Let's Build Resilient Systems Together</h2>
+          <p class="contact-desc">
+            Currently available for Software Engineering, AI/ML Engineering, and Distributed Systems roles globally (Remote or Relocation).
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:lyak@ept.sn" class="btn btn-primary">
+              Send Email (lyak@ept.sn)
+            </a>
+            <a href="https://linkedin.com/in/abdoulkarim-ly-9a083b282" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Connect on LinkedIn ↗
+            </a>
+            <a href="https://github.com/kira9292" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Explore GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Abdoulkarim Ly. Engineered for performance and scalability.</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
