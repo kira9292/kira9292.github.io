@@ -65,4 +65,34 @@ document.addEventListener('DOMContentLoaded', () => {
       toast.classList.remove('show');
     }, 3000);
   }
+
+  // Certificate Lightbox Modal
+  const lightbox = document.getElementById('cert-lightbox');
+  const lightboxImg = document.getElementById('cert-lightbox-img');
+  const lightboxTitle = document.getElementById('cert-lightbox-title');
+
+  window.openCertificateModal = function(src, title) {
+    if (!lightbox || !lightboxImg) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = title || 'Official Certificate';
+    if (lightboxTitle) lightboxTitle.innerText = title || 'Official Certificate';
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+
+  window.closeCertificateModal = function() {
+    if (!lightbox) return;
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  };
+
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) window.closeCertificateModal();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') window.closeCertificateModal();
+  });
 });

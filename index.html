@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abdoulkarim Ly — Software & AI Systems Engineer</title>
   <meta name="description" content="Portfolio of Abdoulkarim Ly — Software & AI Systems Engineer specialized in Distributed Systems, Cloud Architectures, and MLOps / RAG." />
-  <link rel="stylesheet" href="./style.css?v=12" />
+  <link rel="stylesheet" href="./style.css?v=13" />
 </head>
 <body>
 
@@ -79,6 +79,10 @@
 
         <!-- Key Metrics Grid -->
         <div class="metrics-grid">
+          <div class="metric-card metric-card-featured">
+            <div class="metric-value">Top 15%</div>
+            <div class="metric-label">ACM UbiComp &amp; ISWC 2026 (CUHK-X)</div>
+          </div>
           <div class="metric-card">
             <div class="metric-value">3x 1st Prize</div>
             <div class="metric-label">Hackathon Winner (PAS, YOG, Senelec)</div>
@@ -91,10 +95,6 @@
             <div class="metric-value">R² = 0.891</div>
             <div class="metric-label">MLOps Pricing Benchmark (54 Runs)</div>
           </div>
-          <div class="metric-card">
-            <div class="metric-value">Enterprise</div>
-            <div class="metric-label">OpenShift & Meta APIs in Production</div>
-          </div>
         </div>
       </div>
     </section>
@@ -103,35 +103,63 @@
     <section id="awards" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Recognition</div>
-          <h2 class="section-title">Honors & Hackathon Awards</h2>
+          <div class="section-tag">Recognition &amp; Research Challenges</div>
+          <h2 class="section-title">International Distinctions &amp; Awards</h2>
         </div>
 
-        <div class="awards-grid">
-          <div class="award-card">
-            <div>
-              <span class="award-badge">Excellence Award — Top 15%</span>
-              <h3 class="award-title">CUHK-X Multimodal Human Activity Challenge 2026</h3>
-              <p class="award-desc">
-                Co-located with <strong>ACM UbiComp 2026 &amp; ISWC 2026</strong>. Ranked within the Top 15% on the official Kaggle private leaderboard (Track 2: Large Model Track — Multimodal VQA &amp; Human Activity Understanding, Team <code>zoro9292</code>).
-              </p>
-            </div>
-            <div>
-              <div class="award-impact" style="margin-bottom: 0.85rem;">
-                Impact: Reproducible, privacy-preserving multimodal activity recognition &amp; VQA reasoning.
+        <!-- Featured International Distinction -->
+        <article class="award-spotlight">
+          <div class="spotlight-content">
+            <span class="spotlight-eyebrow">Excellence Award • ACM UbiComp &amp; ISWC 2026</span>
+            <h3 class="spotlight-title">CUHK-X Multimodal Human Activity Challenge 2026</h3>
+            <p class="spotlight-desc">
+              Awarded an official <strong>Excellence Award</strong> on the Kaggle private leaderboard, co-located with the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp 2026) and the International Symposium on Wearable Computers (ISWC 2026).
+            </p>
+
+            <div class="spotlight-facts">
+              <div class="spotlight-fact">
+                <span class="spotlight-fact-label">Standing</span>
+                <span class="spotlight-fact-value">Top 15% of all participating teams (Private Leaderboard)</span>
               </div>
-              <a href="./assets/cuhk-x-2026-award.jpg" target="_blank" rel="noopener noreferrer" class="project-link">
-                View Official Certificate ↗
+              <div class="spotlight-fact">
+                <span class="spotlight-fact-label">Track</span>
+                <span class="spotlight-fact-value">Track 2 — Large Model Track (Multimodal VQA &amp; Activity Reasoning)</span>
+              </div>
+              <div class="spotlight-fact">
+                <span class="spotlight-fact-label">Focus</span>
+                <span class="spotlight-fact-value">Reproducible, privacy-preserving multimodal activity recognition (Team zoro9292)</span>
+              </div>
+            </div>
+
+            <div class="spotlight-actions">
+              <button type="button" class="btn btn-primary" onclick="openCertificateModal('./assets/cuhk-x-2026-award.jpg', 'CUHK-X Multimodal Human Activity Challenge 2026 — Excellence Award')">
+                Inspect Certificate
+              </button>
+              <a href="./assets/cuhk-x-2026-award.jpg" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Open Full Image ↗
               </a>
             </div>
           </div>
 
+          <button type="button" class="certificate-frame" onclick="openCertificateModal('./assets/cuhk-x-2026-award.jpg', 'CUHK-X Multimodal Human Activity Challenge 2026 — Excellence Award')" aria-label="View CUHK-X 2026 Excellence Award Certificate">
+            <img src="./assets/cuhk-x-2026-award.jpg" alt="CUHK-X Multimodal Human Activity Challenge 2026 Excellence Award Certificate for Abdoulkarim Ly" class="certificate-thumb" />
+            <div class="certificate-caption">
+              <span>ACM UbiComp / ISWC 2026 • CUHK AIoT</span>
+              <span>Click to enlarge ↗</span>
+            </div>
+          </button>
+        </article>
+
+        <div class="awards-grid">
           <div class="award-card">
             <div>
-              <span class="award-badge">1st Prize Winner</span>
+              <div class="award-card-head">
+                <span class="award-badge">1st Prize Winner</span>
+                <span class="award-index">01</span>
+              </div>
               <h3 class="award-title">PAS Challenge 2024 (Team BrainX)</h3>
               <p class="award-desc">
-                Real-time IoT telemetry stream processing & ML for Petrosen hydrocarbon transport pipelines.
+                Real-time IoT telemetry stream processing &amp; ML for Petrosen hydrocarbon transport pipelines.
               </p>
             </div>
             <div class="award-impact">
@@ -141,7 +169,10 @@
 
           <div class="award-card">
             <div>
-              <span class="award-badge">1st Prize Winner</span>
+              <div class="award-card-head">
+                <span class="award-badge">1st Prize Winner</span>
+                <span class="award-index">02</span>
+              </div>
               <h3 class="award-title">Official YOG Dakar 2026 Hackathon</h3>
               <p class="award-desc">
                 Architected <strong>DakarFlow</strong>, an event-scale digital spectator solution uniting real-time multi-venue routing and conversational virtual assistant.
@@ -154,21 +185,27 @@
 
           <div class="award-card">
             <div>
-              <span class="award-badge">1st Prize Winner</span>
+              <div class="award-card-head">
+                <span class="award-badge">1st Prize Winner</span>
+                <span class="award-index">03</span>
+              </div>
               <h3 class="award-title">Senelec 72h Hackathon</h3>
               <p class="award-desc">
-                Engineered an omnichannel conversational AI agent on Meta Developer APIs (WhatsApp Cloud & Messenger) with automated triage workflows.
+                Engineered an omnichannel conversational AI agent on Meta Developer APIs (WhatsApp Cloud &amp; Messenger) with automated triage workflows.
               </p>
             </div>
             <div class="award-impact">
-              Deployment: Automated business workflows & Azure DevOps CI/CD.
+              Deployment: Automated business workflows &amp; Azure DevOps CI/CD.
             </div>
           </div>
 
           <div class="award-card">
             <div>
-              <span class="award-badge">Trophy Winner</span>
-              <h3 class="award-title">Africa T-Award 2025 & PAS Challenge 2025</h3>
+              <div class="award-card-head">
+                <span class="award-badge">Trophy Winner</span>
+                <span class="award-index">04</span>
+              </div>
+              <h3 class="award-title">Africa T-Award 2025 &amp; PAS Challenge 2025</h3>
               <p class="award-desc">
                 Honored with the Continental Africa T-Award 2025 Trophy and 3rd Prize at the PAS Challenge 2025 for engineering innovation.
               </p>
@@ -640,6 +677,17 @@
     </section>
   </main>
 
+  <!-- Certificate Lightbox Modal -->
+  <div id="cert-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="cert-lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <span id="cert-lightbox-title" class="lightbox-title">Official Certificate</span>
+        <button type="button" class="btn btn-secondary" style="padding: 0.35rem 0.75rem; font-size: 0.8rem;" onclick="closeCertificateModal()">Close</button>
+      </div>
+      <img id="cert-lightbox-img" src="" alt="Certificate preview" class="lightbox-img" />
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
@@ -647,6 +695,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=12"></script>
+  <script src="./app.js?v=13"></script>
 </body>
 </html>
