@@ -1,12 +1,12 @@
 // Portfolio Interactive Logic
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Theme Toggle (Default to Light / Warm Beige)
+  // Theme Toggle (Default to Dark)
   const themeToggleBtn = document.getElementById('theme-toggle');
   const savedTheme = localStorage.getItem('theme');
   
-  // Set default theme to light (Blanc et Beige) if not explicitly set
-  const currentTheme = savedTheme ? savedTheme : 'light';
+  // Set default theme to dark if not explicitly set
+  const currentTheme = savedTheme ? savedTheme : 'dark';
   document.documentElement.setAttribute('data-theme', currentTheme);
 
   if (themeToggleBtn) {

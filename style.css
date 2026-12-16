@@ -37,6 +37,9 @@
   --accent-badge: #2D2821;
   --status-green: #4ADE80;
   --status-green-bg: #1A2E22;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.45);
 }
 
 * {
