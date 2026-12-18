@@ -1,6 +1,6 @@
 # Portfolio Web d'Abdoulkarim Ly
 
-Un portfolio d'ingénieur moderne, minimaliste, ultra-rapide (< 100ms), dark-mode natif, orienté métriques et impact technique pour les Big Tech.
+Un portfolio d'ingénieur moderne, minimaliste, ultra-rapide (< 100ms), dark-mode natif, orienté métriques et impact technique.
 
 ---
 
